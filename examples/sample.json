@@ -1,0 +1,54 @@
+{
+  "assets": [
+    {
+      "name": "CRM database",
+      "owner": "IT",
+      "classification": "Confidential",
+      "likelihood": 3,
+      "impact": 5,
+      "confidentiality": 5,
+      "integrity": 4,
+      "availability": 4
+    },
+    {
+      "name": "Public website",
+      "owner": "Marketing",
+      "classification": "Public",
+      "likelihood": 4,
+      "impact": 3,
+      "confidentiality": 1,
+      "integrity": 4,
+      "availability": 4
+    },
+    {
+      "name": "Payroll share",
+      "owner": "",
+      "classification": "",
+      "likelihood": 2,
+      "impact": 5,
+      "confidentiality": 5,
+      "integrity": 5,
+      "availability": 3
+    },
+    {
+      "name": "Office printer",
+      "owner": "Admin",
+      "classification": "Internal",
+      "likelihood": 1,
+      "impact": 1,
+      "confidentiality": 1,
+      "integrity": 1,
+      "availability": 2
+    },
+    {
+      "name": "VPN gateway",
+      "owner": "IT",
+      "classification": "Internal",
+      "likelihood": 4,
+      "impact": 4,
+      "confidentiality": 4,
+      "integrity": 4,
+      "availability": 5
+    }
+  ]
+}
